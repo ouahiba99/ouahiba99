@@ -37,14 +37,6 @@
 
 ---
 
-## 👋 About me
-
-I'm a Telecom & ICT Engineer and DataOps / Cloud Consultant who enjoys turning complex data workflows into reliable, observable systems. The pixel-art companion above is the little visual signature of this profile.
-
-My work sits at the intersection of **data engineering, cloud infrastructure, automation and telecom operations** — from building pipelines and analytics tools to supporting production systems.
-
-I'm also exploring **applied AI**: practical GenAI use cases, LLM-powered workflows, retrieval-augmented generation (RAG), AI agents and model serving. My focus is on making intelligent systems useful, measurable and dependable — not just adding AI for the sake of it.
-
 <p align="center">
   <img src="./assets/cards/02-ai-focus.svg" width="96%" alt="Applied AI focus: GenAI, LLMs, RAG, MLOps and model serving." />
 </p>
