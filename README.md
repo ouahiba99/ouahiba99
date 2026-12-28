@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td width="34%" align="center" valign="middle">
-      <img src="./assets/hiba-pixel.webp" width="220" alt="Hiba's pixel-art avatar: a girl with a high ponytail, headphones and a dark hoodie." />
+      <img src="./assets/hiba-pixel-mascot.gif" width="220" alt="Animated pixel-art Hiba mascot in a gray-purple hijab, smiling and gently bouncing with sparkles." />
     </td>
     <td width="66%" valign="middle">
       <h2>Hey, I'm Hiba 👋</h2>
@@ -39,7 +39,7 @@
 
 ## 👋 About me
 
-I'm a Telecom & ICT Engineer and DataOps / Cloud Consultant who enjoys turning complex data workflows into reliable, observable systems. The pixel-art companion above is the little visual signature of this profile.
+I'm a Telecom & ICT Engineer and DataOps / Cloud Consultant who enjoys turning complex data workflows into reliable, observable systems. The animated pixel-art companion above is the little visual signature of this profile.
 
 My work sits at the intersection of **data engineering, cloud infrastructure, automation and telecom operations** — from building pipelines and analytics tools to supporting production systems.
 
