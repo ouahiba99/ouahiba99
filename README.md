@@ -1,112 +1,117 @@
 <p align="center">
-  <img src="./assets/terminal.svg" width="96%" alt="Terminal: ouahiba99@github ./welcome --profile" />
-</p>
-<p align="center">
-  <img src="./assets/sections/01-system-overview.svg" width="96%" alt="[01] System overview" />
+  <img src="./assets/terminal.svg" width="100%" alt="Ouahiba's developer terminal — DataOps, Cloud, MLOps, Telecom and Automation" />
 </p>
 
 <p align="center">
-  <img src="./assets/cards/01-overview.svg" width="96%" alt="I'm a Telecom & ICT State Engineer and DataOps & Cloud Consultant focused on building reliable systems at the intersection of data engineering, cloud infrastructure, MLOps, and telecom operations. I enjoy turning complex technical requirements into automated, observable, and production-ready solutions." />
+  <a href="https://github.com/ouahiba99/ouahiba99.github.io">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/datadrivenmind">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:ahmidouahiba@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=ouahiba99&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59165621%3Fv%3D4&items=Data%20Engineering%3A%3APipelines%20%26%20orchestration%7CCloud%20Infrastructure%3A%3AReliable%20platform%20delivery%7CTelecom%20Operations%3A%3AMonitoring%20%26%20performance&variant=wow&v=ouahiba-focus-1&mode=dark" width="96%" alt="Profile overview" />
+  <img src="./assets/sections/01-system-overview.svg" width="96%" alt="01 — System overview" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Data_Engineering-Pipelines-4d9dff.svg?variant=secondary&theme=blue&size=sm&mode=dark" />
-    <img alt="Data Engineering" src="https://shieldcn.dev/badge/Data_Engineering-Pipelines-4d9dff.svg?variant=secondary&theme=blue&size=sm&mode=light" />
-  </picture>
+  <img src="./assets/cards/01-overview.svg" width="96%" alt="Telecom and ICT engineer, DataOps and Cloud consultant building reliable data platforms, automated infrastructure and production-ready systems." />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/highlights?username=ouahiba99&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59165621%3Fv%3D4&items=Data%20Engineering%3A%3APipelines%20%26%20orchestration%7CCloud%20Infrastructure%3A%3AReliable%20platform%20delivery%7CTelecom%20Operations%3A%3AMonitoring%20%26%20performance&variant=wow&v=ouahiba-focus-1&mode=dark" width="96%" alt="Profile highlights: data engineering, cloud infrastructure and telecom operations" />
+</p>
+
+<p align="center">
+  <img src="https://shieldcn.dev/badge/Data_Engineering-Pipelines-4d9dff.svg?variant=secondary&theme=blue&size=sm" alt="Data Engineering" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Cloud-Infrastructure-4d9dff.svg?variant=secondary&theme=blue&size=sm&mode=dark" />
-    <img alt="Cloud Infrastructure" src="https://shieldcn.dev/badge/Cloud-Infrastructure-4d9dff.svg?variant=secondary&theme=blue&size=sm&mode=light" />
-  </picture>
+  <img src="https://shieldcn.dev/badge/Cloud-Infrastructure-4d9dff.svg?variant=secondary&theme=blue&size=sm" alt="Cloud Infrastructure" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/MLOps-Automation-4d9dff.svg?variant=secondary&theme=blue&size=sm&mode=dark" />
-    <img alt="MLOps" src="https://shieldcn.dev/badge/MLOps-Automation-4d9dff.svg?variant=secondary&theme=blue&size=sm&mode=light" />
-  </picture>
+  <img src="https://shieldcn.dev/badge/MLOps-Automation-4d9dff.svg?variant=secondary&theme=blue&size=sm" alt="MLOps" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Telecom-Operations-4d9dff.svg?variant=secondary&theme=blue&size=sm&mode=dark" />
-    <img alt="Telecom Operations" src="https://shieldcn.dev/badge/Telecom-Operations-4d9dff.svg?variant=secondary&theme=blue&size=sm&mode=light" />
-  </picture>
+  <img src="https://shieldcn.dev/badge/Telecom-Operations-4d9dff.svg?variant=secondary&theme=blue&size=sm" alt="Telecom Operations" />
 </p>
 
-<br/>
+---
 
 <p align="center">
-  <img src="./assets/sections/02-core-capabilities.svg" width="96%" alt="[02] Core capabilities" />
+  <img src="./assets/sections/02-core-capabilities.svg" width="96%" alt="02 — Core capabilities" />
 </p>
 
 <p align="center">
-  <img src="./assets/cards/02-capabilities.svg" width="96%" alt="Core capabilities: data engineering, cloud infrastructure, MLOps & automation, observability & telecom." />
+  <img src="./assets/cards/02-capabilities.svg" width="96%" alt="Core capabilities: data engineering, cloud infrastructure, MLOps and automation, observability and telecom operations." />
 </p>
 
-<br/>
+---
 
 <p align="center">
-  <img src="./assets/sections/03-featured-projects.svg" width="96%" alt="[03] Featured projects" />
+  <img src="./assets/sections/03-featured-projects.svg" width="96%" alt="03 — Featured projects" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ouahiba99/bi-dashboard">
+    <img src="./assets/cards/03-project-bi-dashboard.svg" width="96%" alt="BI Dashboard — React and TypeScript analytics workspace for eight public APIs, scheduled book scraping, source-aware insights, comparisons and historical trends." />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ouahiba99/bi-dashboard">
+    <img src="https://shieldcn.dev/group/github/stars/ouahiba99/bi-dashboard+github/last-commit/ouahiba99/bi-dashboard.svg?variant=secondary&theme=blue&size=sm" alt="BI Dashboard stars and last commit" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/ouahiba99/bi-dashboard">View repository ↗</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ouahiba99/MLOPS_training">
-    <img src="./assets/cards/03-project-mlops.svg" width="96%" alt="End-to-End MLOps Platform — production-oriented ML platform for predicting late e-commerce deliveries." />
+    <img src="./assets/cards/03-project-mlops.svg" width="96%" alt="End-to-End MLOps Platform — production-oriented machine learning platform for predicting late e-commerce deliveries." />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ouahiba99/MLOPS_training">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/group/github/stars/ouahiba99/MLOPS_training+github/last-commit/ouahiba99/MLOPS_training.svg?variant=secondary&theme=blue&size=sm&mode=dark" />
-      <img alt="MLOps platform stars and last commit" src="https://shieldcn.dev/group/github/stars/ouahiba99/MLOPS_training+github/last-commit/ouahiba99/MLOPS_training.svg?variant=secondary&theme=blue&size=sm&mode=light" />
-    </picture>
+    <img src="https://shieldcn.dev/group/github/stars/ouahiba99/MLOPS_training+github/last-commit/ouahiba99/MLOPS_training.svg?variant=secondary&theme=blue&size=sm" alt="MLOps platform stars and last commit" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ouahiba99/telecom-network-operations">
-    <img src="./assets/cards/03-project-telecom.svg" width="96%" alt="Telecom Network Operations Platform — engineering platform for simulating, ingesting, processing, and monitoring telecom network data." />
+    <img src="./assets/cards/03-project-telecom.svg" width="96%" alt="Telecom Network Operations Platform — engineering platform for simulating, ingesting, processing and monitoring telecom network data." />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ouahiba99/telecom-network-operations">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/group/github/stars/ouahiba99/telecom-network-operations+github/last-commit/ouahiba99/telecom-network-operations.svg?variant=secondary&theme=blue&size=sm&mode=dark" />
-      <img alt="Telecom platform stars and last commit" src="https://shieldcn.dev/group/github/stars/ouahiba99/telecom-network-operations+github/last-commit/ouahiba99/telecom-network-operations.svg?variant=secondary&theme=blue&size=sm&mode=light" />
-    </picture>
+    <img src="https://shieldcn.dev/group/github/stars/ouahiba99/telecom-network-operations+github/last-commit/ouahiba99/telecom-network-operations.svg?variant=secondary&theme=blue&size=sm" alt="Telecom platform stars and last commit" />
   </a>
 </p>
 
-<br/>
+---
 
 <p align="center">
-  <img src="./assets/sections/04-work-experience.svg" width="96%" alt="[04] Work experience" />
+  <img src="./assets/sections/04-work-experience.svg" width="96%" alt="04 — Work experience" />
 </p>
 
 <p align="center">
-  <img src="./assets/cards/04-experience.svg" width="96%" alt="Work experience: data/analytics operations and telecom network operations." />
+  <img src="./assets/cards/04-experience.svg" width="96%" alt="Experience across analytics operations, data platforms and telecom network operations." />
 </p>
 
-<br/>
+---
 
 <p align="center">
-  <img src="./assets/sections/05-academy.svg" width="96%" alt="[05] Academy" />
+  <img src="./assets/sections/05-academy.svg" width="96%" alt="05 — Academy" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/company/itaar-academy">
-    <img src="./assets/cards/05-academy.svg" width="96%" alt="ITAAR Academy — Founder, technology & practical learning." />
+    <img src="./assets/cards/05-academy.svg" width="96%" alt="ITAAR Academy — Founder, technology and practical learning." />
   </a>
 </p>
 
-<br/>
+---
 
 <p align="center">
-  <img src="./assets/sections/06-github-activity.svg" width="96%" alt="[06] GitHub activity" />
+  <img src="./assets/sections/06-github-activity.svg" width="96%" alt="06 — GitHub activity" />
 </p>
 
 <p align="center">
@@ -119,49 +124,38 @@
 </p>
 
 <p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
   &nbsp;&nbsp;
-  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
+  <img src="./profile/top-langs.svg" height="165" alt="Most-used programming languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ouahiba99&hide_border=true&background=0a1330&ring=4d9dff&fire=7db8ff&currStreakNum=dbe9ff&sideNums=dbe9ff&currStreakLabel=7db8ff&sideLabels=7db8ff&dates=7db8ff" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=ouahiba99&hide_border=true&background=0a1330&ring=4d9dff&fire=7db8ff&currStreakNum=dbe9ff&sideNums=dbe9ff&currStreakLabel=7db8ff&sideLabels=7db8ff&dates=7db8ff" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ouahiba99/ouahiba99/output/github-contribution-grid-snake.svg" width="80%" alt="GitHub contribution snake" />
+  <img src="https://raw.githubusercontent.com/ouahiba99/ouahiba99/output/github-contribution-grid-snake.svg" width="80%" alt="GitHub contribution activity animation" />
 </p>
 
-<br/>
+---
 
 <p align="center">
-  <img src="./assets/sections/07-network.svg" width="96%" alt="[07] Network" />
+  <img src="./assets/sections/07-network.svg" width="96%" alt="07 — Connect" />
 </p>
 
 <p align="center">
   <a href="https://github.com/ouahiba99">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/GitHub-ouahiba99-4d9dff.svg?logo=github&variant=branded&size=lg&mode=dark" />
-      <img alt="GitHub" src="https://shieldcn.dev/badge/GitHub-ouahiba99-4d9dff.svg?logo=github&variant=branded&size=lg&mode=light" />
-    </picture>
+    <img src="https://shieldcn.dev/badge/GitHub-ouahiba99-4d9dff.svg?logo=github&variant=branded&size=lg" alt="GitHub — ouahiba99" />
   </a>
   &nbsp;
   <a href="https://linkedin.com/in/datadrivenmind">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/LinkedIn-datadrivenmind-0A66C2.svg?logo=linkedin&variant=branded&size=lg&mode=dark" />
-      <img alt="LinkedIn" src="https://shieldcn.dev/badge/LinkedIn-datadrivenmind-0A66C2.svg?logo=linkedin&variant=branded&size=lg&mode=light" />
-    </picture>
+    <img src="https://shieldcn.dev/badge/LinkedIn-datadrivenmind-0A66C2.svg?logo=linkedin&variant=branded&size=lg" alt="LinkedIn — datadrivenmind" />
   </a>
   &nbsp;
   <a href="mailto:ahmidouahiba@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Email-ahmidouahiba-4d9dff.svg?logo=gmail&variant=branded&size=lg&mode=dark" />
-      <img alt="Email" src="https://shieldcn.dev/badge/Email-ahmidouahiba-4d9dff.svg?logo=gmail&variant=branded&size=lg&mode=light" />
-    </picture>
+    <img src="https://shieldcn.dev/badge/Email-ahmidouahiba-4d9dff.svg?logo=gmail&variant=branded&size=lg" alt="Email — contact" />
   </a>
 </p>
-
-<br/>
 
 <p align="center">
   <img src="./assets/footer.svg" width="96%" alt="Building reliable systems. Turning data into scalable solutions." />
