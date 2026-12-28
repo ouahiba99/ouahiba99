@@ -56,17 +56,6 @@
   <img src="./assets/cards/02-capabilities.svg" width="96%" alt="Core capabilities across data engineering, cloud infrastructure, MLOps, automation, observability and telecom operations." />
 </p>
 
-| Focus | What I work with |
-|---|---|
-| **Data engineering** | Python, SQL, Spark, Kafka, Airflow, Prefect |
-| **Cloud & DevOps** | Linux, Bash, Docker, Kubernetes, Nginx, CI/CD, AWS, GCP, Azure |
-| **AI & MLOps** | MLflow, DVC, FastAPI, model serving, data and model validation |
-| **Data platforms** | PostgreSQL, MongoDB, Redis |
-| **Observability** | Prometheus, Grafana, Kibana, Nagios, Zabbix |
-| **Telecom systems** | OSS/BSS, network KPIs, monitoring, incident analysis, L2/L3 support |
-
----
-
 ## 🚀 Featured projects
 
 ### 1. BI Dashboard — Multi-source Catalog Intelligence
@@ -74,14 +63,6 @@
 <a href="https://github.com/ouahiba99/bi-dashboard">
   <img src="./assets/cards/03-project-bi-dashboard.svg" width="100%" alt="BI Dashboard — multi-source analytics, comparisons, data quality and historical trends." />
 </a>
-
-A React and TypeScript analytics workspace combining **seven live public APIs** with a scheduled book-data ingestion pipeline. It focuses on source-aware metrics, responsible comparisons, data provenance and useful decision briefs.
-
-- Search, filtering, KPI summaries, ECharts visualizations and CSV exports.
-- Data contracts, Zod validation, quality flags and provider-health monitoring.
-- Scheduled Cheerio scraper with GitHub Actions and historical trend snapshots.
-
-**Stack:** React · TypeScript · Vite · ECharts · Zod · Node.js · Cheerio · GitHub Actions
 
 <p>
   <a href="https://github.com/ouahiba99/bi-dashboard">Explore the repository ↗</a>
@@ -92,16 +73,6 @@ A React and TypeScript analytics workspace combining **seven live public APIs** 
 <a href="https://github.com/ouahiba99/MLOPS_training">
   <img src="./assets/cards/03-project-mlops.svg" width="100%" alt="End-to-end MLOps platform for late-delivery risk prediction." />
 </a>
-
-A production-oriented inference service for predicting late-delivery risk, with an emphasis on reproducible ML workflows and operational reliability.
-
-- FastAPI inference API with validation and leakage checks.
-- DVC artifact versioning and MLflow model registry.
-- Great Expectations data validation, Prometheus monitoring and Nginx reverse proxy.
-- Docker Compose deployment and GitHub Actions CI/CD.
-
-**Stack:** Python · FastAPI · MLflow · DVC · Great Expectations · PostgreSQL · Prometheus · Docker · Nginx
-
 <p>
   <a href="https://github.com/ouahiba99/MLOPS_training">Explore the repository ↗</a>
 </p>
@@ -111,14 +82,6 @@ A production-oriented inference service for predicting late-delivery risk, with 
 <a href="https://github.com/ouahiba99/telecom-network-operations">
   <img src="./assets/cards/03-project-telecom.svg" width="100%" alt="Telecom network operations platform for KPI streaming, alarm detection and NOC observability." />
 </a>
-
-An event-driven telecom monitoring platform that simulates cellular KPIs, detects network degradation and exposes operational insights.
-
-- Kafka-based KPI event streaming and PostgreSQL storage.
-- Rule-based alarm detection for availability, latency, packet loss and radio KPIs.
-- FastAPI endpoints, Grafana NOC dashboards and Docker Compose infrastructure.
-
-**Stack:** Python · Apache Kafka · PostgreSQL · FastAPI · Grafana · Docker
 
 <p>
   <a href="https://github.com/ouahiba99/telecom-network-operations">Explore the repository ↗</a>
