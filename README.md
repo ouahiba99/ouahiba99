@@ -169,7 +169,7 @@ I'm also building **ITAAR Academy**, an education initiative focused on practica
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ouahiba99&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="96%" alt="GitHub profile achievements" />
+  <a href="https://github.com/ouahiba99?tab=achievements">Explore my GitHub achievements ↗</a>
 </p>
 
 <p align="center">
