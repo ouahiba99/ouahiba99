@@ -64,28 +64,17 @@
   <img src="./assets/cards/03-project-bi-dashboard.svg" width="100%" alt="BI Dashboard — multi-source analytics, comparisons, data quality and historical trends." />
 </a>
 
-<p>
-  <a href="https://github.com/ouahiba99/bi-dashboard">Explore the repository ↗</a>
-</p>
-
 ### 2. End-to-End MLOps Platform — Olist Late-Delivery Prediction
 
 <a href="https://github.com/ouahiba99/MLOPS_training">
   <img src="./assets/cards/03-project-mlops.svg" width="100%" alt="End-to-end MLOps platform for late-delivery risk prediction." />
 </a>
-<p>
-  <a href="https://github.com/ouahiba99/MLOPS_training">Explore the repository ↗</a>
-</p>
 
 ### 3. Telecom Network Operations — NOC Monitoring Platform
 
 <a href="https://github.com/ouahiba99/telecom-network-operations">
   <img src="./assets/cards/03-project-telecom.svg" width="100%" alt="Telecom network operations platform for KPI streaming, alarm detection and NOC observability." />
 </a>
-
-<p>
-  <a href="https://github.com/ouahiba99/telecom-network-operations">Explore the repository ↗</a>
-</p>
 
 ---
 
@@ -94,8 +83,6 @@
 <p align="center">
   <img src="./assets/cards/04-experience.svg" width="96%" alt="Experience across analytics operations, data platforms and telecom network operations." />
 </p>
-
-I bring hands-on experience across analytics operations, production support and telecom network operations — working with distributed data platforms, monitoring tools and international telecom environments.
 
 ---
 
@@ -106,8 +93,6 @@ I bring hands-on experience across analytics operations, production support and 
     <img src="./assets/cards/05-academy.svg" width="96%" alt="ITAAR Academy — practical learning in technology, digital skills and languages." />
   </a>
 </p>
-
-I'm also building **ITAAR Academy**, an education initiative focused on practical learning, technology and digital skills.
 
 ---
 
@@ -131,8 +116,6 @@ I'm also building **ITAAR Academy**, an education initiative focused on practica
 ---
 
 ## 🤝 Let's connect
-
-I'm always happy to connect with people working on **data, cloud, AI, DevOps and telecom** — especially those who enjoy learning, building and sharing ideas.
 
 <p align="center">
   <a href="https://github.com/ouahiba99">
