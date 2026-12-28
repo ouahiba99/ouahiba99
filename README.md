@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/pixel-coder.svg" width="100%" alt="Animated pixel-art developer coding at a glowing workstation." />
+</p>
+
+<p align="center">
   <a href="https://ouahiba99.github.io">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/datadrivenmind">LinkedIn</a>
