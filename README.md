@@ -46,6 +46,24 @@
 
 ---
 
+---
+<p align="center">
+  <img src="./assets/cards/02-ai-focus.svg" width="96%" alt="Applied AI focus: exploring GenAI, LLMs, retrieval-augmented generation, MLOps and model serving." />
+</p>
+
+<p align="center">
+  <strong>AI, but make it practical.</strong><br/>
+  DataOps &amp; Cloud Consultant · Applied AI &amp; MLOps enthusiast · Telecom &amp; ICT Engineer.
+  Exploring LLM-powered workflows, retrieval-augmented generation (RAG), model serving and intelligent automation — with a focus on useful systems, trustworthy data and reliable deployment.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GenAI-Exploring-8b5cf6?style=flat-square&logo=openai&logoColor=white" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/LLM_Workflows-Hands--on-6366f1?style=flat-square" alt="LLM workflows" />
+  <img src="https://img.shields.io/badge/RAG-Learning-7c3aed?style=flat-square" alt="Retrieval augmented generation" />
+  <img src="https://img.shields.io/badge/MLOps-Project--based-2563eb?style=flat-square" alt="MLOps" />
+</p>
+
 <p align="center">
   <img src="./assets/sections/02-core-capabilities.svg" width="96%" alt="02 — Core capabilities" />
 </p>
@@ -133,6 +151,10 @@
       <img alt="Lifetime public commits" src="https://shieldcn.dev/chart/github/commits/ouahiba99.svg?theme=blue&mode=light&bg=transparent&border=false&width=800&height=220&title=Lifetime+commits&color=4d9dff" />
     </picture>
   </a>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ouahiba99&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="96%" alt="GitHub profile achievement trophies" />
 </p>
 
 <p align="center">
