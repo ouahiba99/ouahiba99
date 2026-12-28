@@ -11,6 +11,16 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=7DB8FF&center=true&vCenter=true&width=760&lines=DataOps+%26+Cloud+Consultant;Applied+AI+%26+MLOps+Enthusiast;Telecom+%26+ICT+Engineer;Building+systems+that+turn+data+into+impact" alt="Typing introduction: DataOps, Cloud, Applied AI, MLOps and Telecom" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ouahiba99&style=for-the-badge&color=1d4ed8&label=PROFILE+VIEWS" alt="Profile views" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/ouahiba99?style=for-the-badge&logo=github&label=FOLLOWERS&color=334155" alt="GitHub followers" />
+</p>
+
+<p align="center">
   <img src="./assets/sections/01-system-overview.svg" width="96%" alt="01 — System overview" />
 </p>
 
@@ -28,6 +38,8 @@
   <img src="https://shieldcn.dev/badge/Cloud-Infrastructure-4d9dff.svg?variant=secondary&theme=blue&size=sm" alt="Cloud Infrastructure" />
   &nbsp;
   <img src="https://shieldcn.dev/badge/MLOps-Automation-4d9dff.svg?variant=secondary&theme=blue&size=sm" alt="MLOps" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Applied_AI-LLMs%20%26%20GenAI-8b5cf6?style=flat-square" alt="Applied AI, LLMs and Generative AI" />
   &nbsp;
   <img src="https://shieldcn.dev/badge/Telecom-Operations-4d9dff.svg?variant=secondary&theme=blue&size=sm" alt="Telecom Operations" />
 </p>
@@ -158,5 +170,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="96%" alt="Building reliable systems. Turning data into scalable solutions." />
+  <img src="./assets/footer.svg" width="96%" alt="Building reliable systems. Exploring applied AI. Turning data into scalable solutions." />
 </p>
