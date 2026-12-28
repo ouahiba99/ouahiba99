@@ -1,199 +1,147 @@
-<p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Developer terminal — DataOps, Cloud, MLOps, Applied AI and Telecom" />
-</p>
+<!--
+  Profile README inspired by community profile-template patterns:
+  https://github.com/aixisstudio/github-profile-templates
+  Hiring-focused structure: clear positioning, selected proof, skills, experience, contact.
+-->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=7DB8FF&center=true&vCenter=true&width=760&lines=DataOps+%26+Cloud+Consultant;Applied+AI+%26+MLOps+Enthusiast;Telecom+%26+ICT+Engineer;Building+systems+that+turn+data+into+impact" alt="DataOps, Cloud, Applied AI, MLOps and Telecom" />
-</p>
+<div align="center">
 
-<table>
-  <tr>
-    <td width="34%" align="center" valign="middle">
-      <img src="./assets/hiba-pixel-mascot.gif" width="220" alt="Animated pixel-art Hiba mascot in a gray-purple hijab, smiling and gently bouncing with sparkles." />
-    </td>
-    <td width="66%" valign="middle">
-      <h2>Hey, I'm Hiba 👋</h2>
-      <p><strong>DataOps &amp; Cloud Consultant · Telecom &amp; ICT Engineer</strong></p>
-      <p>I build reliable data platforms, automate cloud operations and explore practical AI. Usually listening to music, learning something new, or turning an idea into a working project. 🎧</p>
-      <p><code>BUILD</code> · <code>LEARN</code> · <code>SHIP</code> · <code>REPEAT</code></p>
-    </td>
-  </tr>
-</table>
+<img src="./assets/hiba-pixel-mascot.gif" width="112" alt="Hiba's animated pixel-art mascot wearing a gray-purple hijab" />
 
-<p align="center">
-  <a href="https://ouahiba99.github.io">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/datadrivenmind">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:ahmidouahiba@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ouahiba99">GitHub</a>
-</p>
+# Ouahiba Ahmid
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ouahiba99&style=flat-square&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/ouahiba99?style=flat-square&logo=github&label=FOLLOWERS&color=334155" alt="GitHub followers" />
-</p>
+### DataOps · Cloud Operations · Linux / DevOps · Telecom & ICT
+
+**I build and support reliable data platforms, production systems, and cloud-native workflows.**
+
+[Portfolio](https://ouahiba99.github.io) · [LinkedIn](https://www.linkedin.com/in/datadrivenmind) · [Email](mailto:ahmidouahiba@gmail.com) · [GitHub](https://github.com/ouahiba99)
+
+<sub>Based in Algeria · Open to remote opportunities and international teams</sub>
+
+</div>
 
 ---
 
-## 👋 About me
+## Profile
 
-I'm a Telecom & ICT Engineer and DataOps / Cloud Consultant who enjoys turning complex data workflows into reliable, observable systems. The animated pixel-art companion above is the little visual signature of this profile.
+Telecom & ICT Engineer with **2 years of hands-on experience** across analytics operations, L2/L3 production support, and telecom network operations.
 
-My work sits at the intersection of **data engineering, cloud infrastructure, automation and telecom operations** — from building pipelines and analytics tools to supporting production systems.
+I work across the operational lifecycle: investigating incidents, troubleshooting Linux and data-platform issues, maintaining workflows, improving observability, and helping keep production services reliable. I also build practical projects in data engineering, DevOps, and MLOps.
 
-I'm also exploring **applied AI**: practical GenAI use cases, LLM-powered workflows, retrieval-augmented generation (RAG), AI agents and model serving. My focus is on making intelligent systems useful, measurable and dependable — not just adding AI for the sake of it.
+**Roles of interest:** Support Engineer (L2/L3) · DevOps / Cloud Operations Engineer · DataOps Engineer · Data Platform Support Engineer.
 
-<p align="center">
-  <img src="./assets/cards/02-ai-focus.svg" width="96%" alt="Applied AI focus: GenAI, LLMs, RAG, MLOps and model serving." />
-</p>
+## Selected work
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GenAI-Exploring-8b5cf6?style=flat-square&logo=openai&logoColor=white" alt="Generative AI — exploring" />
-  <img src="https://img.shields.io/badge/LLM_Workflows-Exploring-6366f1?style=flat-square" alt="LLM workflows — exploring" />
-  <img src="https://img.shields.io/badge/RAG-Exploring-7c3aed?style=flat-square" alt="RAG — exploring" />
-  <img src="https://img.shields.io/badge/MLOps-Project--based-2563eb?style=flat-square" alt="MLOps — project based" />
-</p>
+These projects demonstrate how I approach data quality, automation, observability, and production-oriented engineering.
+
+### 1. Multi-source BI Dashboard
+
+**A source-aware analytics workspace** that brings together marketplace, books, food, beauty, and cryptocurrency catalog data.
+
+- Integrated seven public APIs and a separately scheduled book-data scraper.
+- Built typed normalization and validation with TypeScript and Zod.
+- Added source-aware KPIs, filtering, ECharts visualizations, CSV exports, and provider-health handling.
+- Implemented scheduled ingestion with Node.js, Cheerio, and GitHub Actions.
+
+**Technologies:** React · TypeScript · Python · Node.js · Zod · ECharts · GitHub Actions
+
+[Repository & technical documentation →](https://github.com/ouahiba99/bi-dashboard)
+
+### 2. Olist Late-Delivery Prediction — MLOps Platform
+
+**An end-to-end prediction service** designed around reproducible ML workflows and operational reliability.
+
+- Exposed model inference through a FastAPI service.
+- Versioned data and model artifacts with DVC; tracked experiments and models with MLflow.
+- Added Great Expectations validation, PostgreSQL, Prometheus monitoring, and an Nginx reverse proxy.
+- Containerized the stack and automated checks through GitHub Actions.
+
+**Technologies:** Python · FastAPI · MLflow · DVC · Great Expectations · PostgreSQL · Prometheus · Docker · Nginx
+
+[Repository & implementation details →](https://github.com/ouahiba99/MLOPS_training)
+
+### 3. Telecom Network Operations — NOC Monitoring
+
+**An event-driven telecom monitoring project** for streaming network KPIs and detecting service degradation.
+
+- Simulates cellular performance indicators and streams events through Kafka.
+- Stores KPI measurements and alarms in PostgreSQL.
+- Detects threshold-based conditions for availability, latency, packet loss, and radio KPIs.
+- Exposes monitoring APIs and Grafana NOC dashboards.
+
+**Technologies:** Python · Apache Kafka · PostgreSQL · FastAPI · Grafana · Docker Compose
+
+[Repository & architecture →](https://github.com/ouahiba99/telecom-network-operations)
 
 ---
 
-## 🧩 What I build
+## Professional experience
 
-<p align="center">
-  <img src="./assets/cards/02-capabilities.svg" width="96%" alt="Core capabilities across data engineering, cloud infrastructure, MLOps, automation, observability and telecom operations." />
-</p>
+### Analytics Operations Consultant — Seamless Distribution Systems (Riaktr)
+*Remote · Oct 2024 – Jun 2026*
 
-| Focus | What I work with |
+- Provided L2/L3 support for production analytics and data-platform workloads in international telecom environments.
+- Investigated Spark, MongoDB, PostgreSQL, and Redis issues using logs, SQL, and operational diagnostics.
+- Supported and monitored data workflows orchestrated with Airflow and Prefect.
+- Managed incident communication, prioritization, and follow-up through Jira, Slack, and Confluence.
+- Handled **40+ support tickets per month** while maintaining a **93% SLA achievement rate**.
+
+### NOC Engineer — Huawei Algeria
+*Jul 2024 – Sep 2024*
+
+- Supported telecom network operations in an Ooredoo NOC environment alongside Huawei teams.
+- Monitored network performance and investigated alarms, service degradation, and KPI anomalies.
+- Worked with network-management and monitoring platforms including NetAct, Ericsson ENM, Huawei U2020, ZTE NetNumen, Nagios, and Zabbix.
+- Used operational ticketing and reporting workflows to document incidents and coordinate resolution.
+
+---
+
+## Technical toolkit
+
+| Area | Tools and technologies |
 |---|---|
-| **Data engineering** | Python, SQL, Spark, Kafka, Airflow, Prefect |
-| **Cloud & DevOps** | Linux, Bash, Docker, Kubernetes, Nginx, CI/CD, AWS, GCP, Azure |
-| **AI & MLOps** | MLflow, DVC, FastAPI, model serving, data and model validation |
-| **Data platforms** | PostgreSQL, MongoDB, Redis |
-| **Observability** | Prometheus, Grafana, Kibana, Nagios, Zabbix |
-| **Telecom systems** | OSS/BSS, network KPIs, monitoring, incident analysis, L2/L3 support |
+| **Systems & support** | Linux · Bash · Python · L2/L3 troubleshooting · Incident management · RCA · SLA |
+| **Cloud & DevOps** | Docker · Docker Compose · Git · GitHub Actions · CI/CD · Nginx · AWS · GCP · Azure |
+| **Data engineering** | SQL · Apache Spark · Kafka · Airflow · Prefect |
+| **Databases** | PostgreSQL · MongoDB · Redis |
+| **Observability** | Prometheus · Grafana · Kibana · Nagios · Zabbix |
+| **APIs & development** | Python · FastAPI · REST · TypeScript |
+
+## Education & certifications
+
+- **State Engineer in Telecommunications & Digital Technologies** — ENSTTIC (formerly INTTIC), Algeria.
+- Google Cloud Foundations
+- Oracle Cloud Infrastructure Foundations Associate
+- Cisco Networking Basics
+
+## Beyond engineering
+
+I’m also building **ITAAR Academy**, an education initiative focused on practical learning, technology, digital skills, and languages.
+
+[ITAAR Academy on LinkedIn →](https://www.linkedin.com/company/itaar-academy)
 
 ---
 
-## 🚀 Featured projects
+## Let's talk
 
-### 1. BI Dashboard — Multi-source Catalog Intelligence
+I'm interested in remote opportunities involving **technical support, Linux, cloud operations, DevOps, DataOps, and data platforms**. I enjoy working with international teams and solving practical production problems.
 
-<a href="https://github.com/ouahiba99/bi-dashboard">
-  <img src="./assets/cards/03-project-bi-dashboard.svg" width="100%" alt="BI Dashboard — multi-source analytics, comparisons, data quality and historical trends." />
-</a>
+- **Email:** [ahmidouahiba@gmail.com](mailto:ahmidouahiba@gmail.com)
+- **LinkedIn:** [linkedin.com/in/datadrivenmind](https://www.linkedin.com/in/datadrivenmind)
+- **Portfolio:** [ouahiba99.github.io](https://ouahiba99.github.io)
+- **GitHub:** [github.com/ouahiba99](https://github.com/ouahiba99)
 
-A React and TypeScript analytics workspace combining **seven live public APIs** with a scheduled book-data ingestion pipeline. It focuses on source-aware metrics, responsible comparisons, data provenance and useful decision briefs.
+<details>
+<summary>GitHub activity</summary>
+<br />
+<div align="center">
 
-- Search, filtering, KPI summaries, ECharts visualizations and CSV exports.
-- Data contracts, Zod validation, quality flags and provider-health monitoring.
-- Scheduled Cheerio scraper with GitHub Actions and historical trend snapshots.
+<img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
+<img src="./profile/top-langs.svg" height="165" alt="Most-used programming languages" />
 
-**Stack:** React · TypeScript · Vite · ECharts · Zod · Node.js · Cheerio · GitHub Actions
+<img src="https://streak-stats.demolab.com?user=ouahiba99&hide_border=true&background=0a1330&ring=4d9dff&fire=7db8ff&currStreakNum=dbe9ff&sideNums=dbe9ff&currStreakLabel=7db8ff&sideLabels=7db8ff&dates=7db8ff" alt="GitHub contribution streak" />
 
-<p>
-  <a href="https://github.com/ouahiba99/bi-dashboard">Explore the repository ↗</a>
-</p>
+<img src="https://raw.githubusercontent.com/ouahiba99/ouahiba99/output/github-contribution-grid-snake.svg" width="80%" alt="Animated GitHub contribution graph" />
 
-### 2. End-to-End MLOps Platform — Olist Late-Delivery Prediction
-
-<a href="https://github.com/ouahiba99/MLOPS_training">
-  <img src="./assets/cards/03-project-mlops.svg" width="100%" alt="End-to-end MLOps platform for late-delivery risk prediction." />
-</a>
-
-A production-oriented inference service for predicting late-delivery risk, with an emphasis on reproducible ML workflows and operational reliability.
-
-- FastAPI inference API with validation and leakage checks.
-- DVC artifact versioning and MLflow model registry.
-- Great Expectations data validation, Prometheus monitoring and Nginx reverse proxy.
-- Docker Compose deployment and GitHub Actions CI/CD.
-
-**Stack:** Python · FastAPI · MLflow · DVC · Great Expectations · PostgreSQL · Prometheus · Docker · Nginx
-
-<p>
-  <a href="https://github.com/ouahiba99/MLOPS_training">Explore the repository ↗</a>
-</p>
-
-### 3. Telecom Network Operations — NOC Monitoring Platform
-
-<a href="https://github.com/ouahiba99/telecom-network-operations">
-  <img src="./assets/cards/03-project-telecom.svg" width="100%" alt="Telecom network operations platform for KPI streaming, alarm detection and NOC observability." />
-</a>
-
-An event-driven telecom monitoring platform that simulates cellular KPIs, detects network degradation and exposes operational insights.
-
-- Kafka-based KPI event streaming and PostgreSQL storage.
-- Rule-based alarm detection for availability, latency, packet loss and radio KPIs.
-- FastAPI endpoints, Grafana NOC dashboards and Docker Compose infrastructure.
-
-**Stack:** Python · Apache Kafka · PostgreSQL · FastAPI · Grafana · Docker
-
-<p>
-  <a href="https://github.com/ouahiba99/telecom-network-operations">Explore the repository ↗</a>
-</p>
-
----
-
-## 💼 Experience
-
-<p align="center">
-  <img src="./assets/cards/04-experience.svg" width="96%" alt="Experience across analytics operations, data platforms and telecom network operations." />
-</p>
-
-I bring hands-on experience across analytics operations, production support and telecom network operations — working with distributed data platforms, monitoring tools and international telecom environments.
-
----
-
-## 🌱 Beyond engineering
-
-<p align="center">
-  <a href="https://www.linkedin.com/company/itaar-academy">
-    <img src="./assets/cards/05-academy.svg" width="96%" alt="ITAAR Academy — practical learning in technology, digital skills and languages." />
-  </a>
-</p>
-
-I'm also building **ITAAR Academy**, an education initiative focused on practical learning, technology and digital skills.
-
----
-
-## 📈 GitHub activity
-
-<p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
-  &nbsp;&nbsp;
-  <img src="./profile/top-langs.svg" height="165" alt="Most-used programming languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ouahiba99&hide_border=true&background=0a1330&ring=4d9dff&fire=7db8ff&currStreakNum=dbe9ff&sideNums=dbe9ff&currStreakLabel=7db8ff&sideLabels=7db8ff&dates=7db8ff" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ouahiba99?tab=achievements">Explore my GitHub achievements ↗</a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ouahiba99/ouahiba99/output/github-contribution-grid-snake.svg" width="80%" alt="Animated GitHub contribution graph" />
-</p>
-
----
-
-## 🤝 Let's connect
-
-I'm always happy to connect with people working on **data, cloud, AI, DevOps and telecom** — especially those who enjoy learning, building and sharing ideas.
-
-<p align="center">
-  <a href="https://github.com/ouahiba99">
-    <img src="https://img.shields.io/badge/GitHub-ouahiba99-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-  <a href="https://linkedin.com/in/datadrivenmind">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile" />
-  </a>
-  <a href="mailto:ahmidouahiba@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" width="96%" alt="Building reliable systems. Exploring applied AI. Turning data into scalable solutions." />
-</p>
+</div>
+</details>
