@@ -30,7 +30,7 @@
   <g class="float2" fill="#a78bfa">
     <path d="M765 76h6v6h-6zM768 68h0v22h0zM757 79h22v0h-22z"/>
   </g>
-  <g class="glimmer" fill="#f8d878" class="pixel">
+  <g class="glimmer pixel" fill="#f8d878">
     <path d="M850 115h8v8h-8zM854 105h0v28h0zM840 119h28v0h-28z"/>
     <path d="M255 145h5v5h-5zM257 138h0v19h0zM248 147h18v0h-18z"/>
   </g>
