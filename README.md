@@ -159,7 +159,7 @@ I'm also building **ITAAR Academy**, an education initiative focused on practica
 ## 📈 GitHub activity
 
 <p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ouahiba99&show_icons=true&theme=algolia&hide_border=true&hide=rank&include_all_commits=true" height="165" alt="Live GitHub statistics from public repository and contribution data" />
   &nbsp;&nbsp;
   <img src="./profile/top-langs.svg" height="165" alt="Most-used programming languages" />
 </p>
@@ -168,9 +168,6 @@ I'm also building **ITAAR Academy**, an education initiative focused on practica
   <img src="https://streak-stats.demolab.com?user=ouahiba99&hide_border=true&background=0a1330&ring=4d9dff&fire=7db8ff&currStreakNum=dbe9ff&sideNums=dbe9ff&currStreakLabel=7db8ff&sideLabels=7db8ff&dates=7db8ff" alt="GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://gitshine.com/trophy?username=ouahiba99&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="96%" alt="GitHub profile achievements" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ouahiba99/ouahiba99/output/github-contribution-grid-snake.svg" width="80%" alt="Animated GitHub contribution graph" />
