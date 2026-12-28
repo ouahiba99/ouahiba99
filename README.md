@@ -6,9 +6,19 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=7DB8FF&center=true&vCenter=true&width=760&lines=DataOps+%26+Cloud+Consultant;Applied+AI+%26+MLOps+Enthusiast;Telecom+%26+ICT+Engineer;Building+systems+that+turn+data+into+impact" alt="DataOps, Cloud, Applied AI, MLOps and Telecom" />
 </p>
 
-<p align="center">
-  <img src="./assets/pixel-coder.svg" width="100%" alt="Animated pixel-art developer coding at a glowing workstation." />
-</p>
+<table>
+  <tr>
+    <td width="34%" align="center" valign="middle">
+      <img src="./assets/hiba-pixel.webp" width="220" alt="Hiba's pixel-art avatar: a girl with a high ponytail, headphones and a dark hoodie." />
+    </td>
+    <td width="66%" valign="middle">
+      <h2>Hey, I'm Hiba 👋</h2>
+      <p><strong>DataOps &amp; Cloud Consultant · Telecom &amp; ICT Engineer</strong></p>
+      <p>I build reliable data platforms, automate cloud operations and explore practical AI. Usually listening to music, learning something new, or turning an idea into a working project. 🎧</p>
+      <p><code>BUILD</code> · <code>LEARN</code> · <code>SHIP</code> · <code>REPEAT</code></p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://ouahiba99.github.io">Portfolio</a>
@@ -29,7 +39,7 @@
 
 ## 👋 About me
 
-I'm a Telecom & ICT Engineer and DataOps / Cloud Consultant who enjoys turning complex data workflows into reliable, observable systems.
+I'm a Telecom & ICT Engineer and DataOps / Cloud Consultant who enjoys turning complex data workflows into reliable, observable systems. The pixel-art companion above is the little visual signature of this profile.
 
 My work sits at the intersection of **data engineering, cloud infrastructure, automation and telecom operations** — from building pipelines and analytics tools to supporting production systems.
 
