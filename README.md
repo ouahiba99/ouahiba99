@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td width="34%" align="center" valign="middle">
-      <img src="./assets/hiba-pixel.webp" width="220" alt="Hiba's pixel-art avatar: a girl with a high ponytail, headphones and a dark hoodie." />
+      <img src="./assets/hiba-pixel-mascot.gif" width="220" alt="Hiba's pixel-art avatar: a girl with a high ponytail, headphones and a dark hoodie." />
     </td>
     <td width="66%" valign="middle">
       <h2>Hey, I'm Hiba 👋</h2>
